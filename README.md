@@ -1,4 +1,4 @@
-## Carlos Alberto
+<img width="292" height="292" alt="image" src="https://github.com/user-attachments/assets/6f47a0d1-8f00-4b1c-9865-9139a1939b88" />## Carlos Alberto
 
 ## Geógrafo / Geoprocessamento / Análise de Dados Geográficos
 
@@ -26,7 +26,7 @@
       </td>
       <td width="25%" align="center">
         <span>Google Earth Engine</span><br><br>
-        <img height="64px" src="https://developers.google.com/static/earth-engine/images/landing_ee_logo_480.png">
+        <img height="64px" src="https://earthengine.google.com/static/images/earth_engine_icon.png">
       </td>
     </tr>
   </tbody>
