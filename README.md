@@ -1,4 +1,4 @@
-<img width="292" height="292" alt="image" src="https://github.com/user-attachments/assets/6f47a0d1-8f00-4b1c-9865-9139a1939b88" />## Carlos Alberto
+## Carlos Alberto
 
 ## Geógrafo / Geoprocessamento / Análise de Dados Geográficos
 
